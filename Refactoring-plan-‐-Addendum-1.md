@@ -3,6 +3,8 @@
 **Author:** ChatGPT  
 **Role:** Formatting and structuring additional points
 
+Addendum 1 to [Refactoring plan](Refactoring-plan)
+
 ---
 
 ## Configuration Tree for Complex Features
