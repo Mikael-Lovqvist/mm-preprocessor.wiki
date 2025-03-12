@@ -4,7 +4,7 @@
 **Role:** Formatting and structuring raw plan
 
 ## Addendum
-See https://github.com/Mikael-Lovqvist/mm-preprocessor/wiki/Refactoring-plan-%E2%80%90-Addendum-1
+- [Addendum 1](Refactoring-plan-‐-Addendum-1)
 
 ## Overview
 This document outlines a refactoring plan to improve the organization, maintainability, and flexibility of the codebase. The refactoring primarily involves restructuring files, introducing new modules, and redesigning certain aspects of the system to better separate concerns and reduce redundancy.
